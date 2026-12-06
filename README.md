@@ -101,7 +101,7 @@ Four builds that show how I think about product, performance and the last ten pe
 ## <code>[ 03 ]</code> // UPLINK
 
 <p align="center">
-  <a href="mailto:adri.hd.mod@gmail.com"><code>EMAIL</code></a> &nbsp;·&nbsp;
+  <a href="mailto:adriglc6@gmail.com"><code>EMAIL</code></a> &nbsp;·&nbsp;
   <a href="https://github.com/adrigm06"><code>GITHUB</code></a> &nbsp;·&nbsp;
   <a href="https://adr-os.vercel.app/"><code>PORTFOLIO</code></a>
 </p>
